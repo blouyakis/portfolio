@@ -12,6 +12,9 @@ HTML5, CSS3, and vanilla ES6 JavaScript.
 | --- | --- |
 | `index.html` | Overview, projects, skills, grant work, experience, service, education, contact |
 | `grant.html` | Massachusetts Clean Energy Center training grant — what it covers and how to apply |
+| `projects/myticket.html` | Mariner credential and sea-time tracker (Expo, React Native, Supabase) |
+| `projects/lifeboard.html` | Shared planning and expense app (Next.js, TypeScript, Postgres) |
+| `projects/ontrack.html` | Team contribution log (Next.js, TypeScript, Supabase) |
 | `projects/gardenbook.html` | Full-stack garden planning app (Node, Express, MongoDB, React 19) |
 | `projects/cashin.html` | Android personal finance app (Kotlin, Jetpack Compose, Firebase) |
 | `projects/agenda-agent.html` | Meeting agenda generator (Node, Express, MongoDB Atlas) |
@@ -37,7 +40,7 @@ index.html            homepage
 grant.html            grant program details
 404.html              not-found page (GitHub Pages serves this automatically)
 robots.txt            crawler policy, points at the sitemap
-sitemap.xml           the five public URLs
+sitemap.xml           the eight public URLs
 projects/             one page per project
 css/
   base.css            design tokens (color, type, spacing) and resets
@@ -71,7 +74,7 @@ Pause control (WCAG 2.2.2), and honors `prefers-reduced-motion`.
 
 **Link previews.** Each page carries Open Graph tags and a canonical URL. `og:image`
 must be an absolute URL, so those point at `https://blouyakis.github.io/portfolio/…`
-— if the site ever moves to a custom domain, update the URLs in the five page heads,
+— if the site ever moves to a custom domain, update the URLs in the eight page heads,
 `sitemap.xml`, `robots.txt`, and the root-relative paths in `404.html`.
 
 ## License

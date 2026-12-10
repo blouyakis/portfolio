@@ -18,7 +18,7 @@
     <meta property="og:title" content="Bobbi Louyakis | Portfolio" />
     <meta
       property="og:description"
-      content="Full-stack developer, Mariner, and EMT on the South Coast of Massachusetts. Web and mobile projects built with Node, Express, MongoDB, React, and Kotlin."
+      content="Full-stack developer, Mariner, and EMT on the South Coast of Massachusetts. Web and mobile projects built with React, Next.js, Node, TypeScript, and Kotlin."
     />
     <meta
       property="og:image"
@@ -93,10 +93,10 @@
             <p class="hero-description">
               I'm a full-stack developer finishing an M.S. in Computer Science
               at Northeastern's Khoury College, building web and mobile
-              applications with Node, Express, MongoDB, React, and Kotlin.
-              Alongside that I work as an EMT and coordinate a Massachusetts
-              Clean Energy Center grant that funds offshore wind training for
-              commercial fishermen.
+              applications with React, Next.js, Node, TypeScript, and Kotlin.
+              Alongside that I work as an EMT, crew a safety vessel on offshore
+              wind projects, and coordinate a Massachusetts Clean Energy Center
+              grant that funds training for commercial fishermen.
             </p>
             <div class="hero-actions">
               <a class="button primary" href="#projects">View Projects</a>
@@ -169,6 +169,36 @@
             <h2>Featured projects</h2>
           </div>
           <div class="grid cards-grid">
+            <a class="project-card" href="projects/myticket.html">
+              <p class="project-tag">MyTicket</p>
+              <h3>Credentials and sea time for mariners</h3>
+              <p>
+                Keep licenses, certificates, and sea days in one place, with warnings before anything expires.
+              </p>
+              <div class="project-meta">
+                Expo + React Native · TypeScript · Supabase
+              </div>
+            </a>
+            <a class="project-card" href="projects/lifeboard.html">
+              <p class="project-tag">LifeBoard</p>
+              <h3>Shared plans, shared costs</h3>
+              <p>
+                Plan together, split costs, and settle up with the fewest payments.
+              </p>
+              <div class="project-meta">
+                Next.js 16 · TypeScript · Postgres
+              </div>
+            </a>
+            <a class="project-card" href="projects/ontrack.html">
+              <p class="project-tag">OnTrack</p>
+              <h3>A shared record of who did what</h3>
+              <p>
+                Teams log their hours and work in one place, with separate views for contributors and the person in charge.
+              </p>
+              <div class="project-meta">
+                Next.js 16 · TypeScript · Supabase
+              </div>
+            </a>
             <a class="project-card" href="projects/gardenbook.html">
               <p class="project-tag">GardenBook</p>
               <h3>Plan what to plant, and when</h3>
@@ -221,18 +251,19 @@
                 <li>Kotlin</li>
                 <li>Swift</li>
                 <li>C</li>
-                <li>C++</li>
-                <li>Rust</li>
                 <li>SQL</li>
                 <li>HTML/CSS</li>
+                <li>Shell</li>
               </ul>
             </div>
             <div class="skill-group">
               <h3>Frameworks &amp; libraries</h3>
               <ul class="tech-list">
                 <li>React</li>
+                <li>Next.js</li>
                 <li>Node.js</li>
                 <li>Express</li>
+                <li>Tailwind CSS</li>
                 <li>Jetpack Compose</li>
                 <li>Passport.js</li>
                 <li>Bootstrap</li>
@@ -241,6 +272,7 @@
             <div class="skill-group">
               <h3>Databases</h3>
               <ul class="tech-list">
+                <li>PostgreSQL (Supabase)</li>
                 <li>MongoDB</li>
                 <li>Firebase Firestore</li>
               </ul>
@@ -262,6 +294,9 @@
                 <li>IntelliJ IDEA</li>
                 <li>PyCharm</li>
                 <li>Vite</li>
+                <li>Vercel</li>
+                <li>GitHub Actions</li>
+                <li>Claude Code</li>
                 <li>AWS</li>
                 <li>Google Cloud Platform</li>
                 <li>Firebase</li>
@@ -271,6 +306,7 @@
               <h3>Practices</h3>
               <ul class="tech-list">
                 <li>REST API design &amp; integration</li>
+                <li>Testing with Vitest &amp; Playwright</li>
                 <li>Authentication &amp; session management</li>
                 <li>Agile team collaboration</li>
               </ul>
@@ -362,11 +398,12 @@
             <article class="work-card">
               <h3>Offshore wind operations</h3>
               <p>
-                Mariner aboard the safety vessel Brittany Eryn supporting Empire
-                Wind construction — crew safety, regulatory compliance, and
-                coordination with offshore construction teams.
+                Independent contractor for Ørsted, working as a mariner and observer
+                aboard the safety vessel Brittany Eryn. Supporting construction
+                on Sunrise Wind (Ørsted) and Empire Wind (Equinor) — crew safety,
+                regulatory compliance, and coordination with offshore teams.
               </p>
-              <div class="project-meta">Empire Wind · Current</div>
+              <div class="project-meta">Ørsted, contract · Apr 2026 – present</div>
             </article>
             <article class="work-card">
               <h3>Grant coordination</h3>
@@ -475,8 +512,8 @@
             <article class="work-card">
               <h3>Coastal Carolina University</h3>
               <p>
-                Three years of study in political science before transferring to
-                Clark University.
+                Three and a half years of study in political science before
+                transferring to Clark University.
               </p>
               <div class="project-meta">
                 Dean's List and National Dean's List
@@ -493,22 +530,27 @@
             <h3>Graduate coursework</h3>
             <p>
               Coursework at Khoury feeds directly into the projects above —
-              CS5610 produced GardenBook and Agenda Agent, and CS4520/5520
+              CS6983 produced LifeBoard and OnTrack, CS5610 produced GardenBook and Agenda Agent, and CS5520
               produced CashIn.
             </p>
             <ul class="tech-list">
+              <li>Intensive Foundations of CS</li>
               <li>Object-Oriented Design</li>
               <li>Algorithms</li>
               <li>Data Structures &amp; Algorithm Applications</li>
               <li>Mobile Application Development</li>
               <li>Discrete Structures</li>
-              <li>Web Development <span class="course-state">in progress</span></li>
+              <li>Web Development</li>
+              <li>AI Coding <span class="course-state">in progress</span></li>
               <li>
-                Foundations of Artificial Intelligence
-                <span class="course-state">Fall 2026</span>
+                Computer Systems <span class="course-state">in progress</span>
               </li>
               <li>
-                Computer Systems <span class="course-state">Fall 2026</span>
+                Foundations of Artificial Intelligence
+                <span class="course-state">Spring 2027</span>
+              </li>
+              <li>
+                Machine Learning <span class="course-state">Spring 2027</span>
               </li>
             </ul>
           </div>
@@ -566,6 +608,12 @@
                 target="_blank"
                 rel="noopener"
                 >github.com/blouyakis</a
+              >
+              <a
+                href="https://www.linkedin.com/in/bobbi-louyakis-75bb0122a"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
               >
             </address>
             <div class="callout-actions">
