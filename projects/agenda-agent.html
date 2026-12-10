@@ -46,9 +46,9 @@
       href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../css/base.css?v=2" />
-    <link rel="stylesheet" href="../css/layout.css?v=2" />
-    <link rel="stylesheet" href="../css/components.css?v=2" />
+    <link rel="stylesheet" href="../css/base.css?v=3" />
+    <link rel="stylesheet" href="../css/layout.css?v=3" />
+    <link rel="stylesheet" href="../css/components.css?v=3" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -96,29 +96,36 @@
         </section>
         <section>
           <h2>A look at it</h2>
+          <p class="shot-hint">Select any screenshot to see it full size.</p>
           <div class="shot-grid">
             <figure class="shot">
-              <img
-                src="../assets/images/projects/agenda-agent/dashboard.jpg"
-                alt="The Agenda Agent dashboard with a New Meeting button beside a list of previous meetings"
-                width="1500"
-                height="786"
-                loading="lazy"
-                decoding="async"
-              />
+              <a class="shot-link" href="../assets/images/projects/agenda-agent/dashboard.jpg" target="_blank" rel="noopener">
+                <img
+                  src="../assets/images/projects/agenda-agent/dashboard.jpg"
+                  alt="The Agenda Agent dashboard with a New Meeting button beside a list of previous meetings"
+                  width="1500"
+                  height="786"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="visually-hidden">Open full size in a new tab</span>
+              </a>
               <figcaption>
                 The dashboard — start a new meeting, or reopen a previous one.
               </figcaption>
             </figure>
             <figure class="shot">
-              <img
-                src="../assets/images/projects/agenda-agent/meeting-form.jpg"
-                alt="The meeting builder showing a Time Distribution slider, a pie chart of minutes per topic, and an attendee picker"
-                width="1500"
-                height="887"
-                loading="lazy"
-                decoding="async"
-              />
+              <a class="shot-link" href="../assets/images/projects/agenda-agent/meeting-form.jpg" target="_blank" rel="noopener">
+                <img
+                  src="../assets/images/projects/agenda-agent/meeting-form.jpg"
+                  alt="The meeting builder showing a Time Distribution slider, a pie chart of minutes per topic, and an attendee picker"
+                  width="1500"
+                  height="887"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="visually-hidden">Open full size in a new tab</span>
+              </a>
               <figcaption>
                 Building a meeting. The Time Distribution slider drives the
                 allocation — pulled left it splits the hour evenly, pulled right
@@ -127,14 +134,17 @@
               </figcaption>
             </figure>
             <figure class="shot">
-              <img
-                src="../assets/images/projects/agenda-agent/agenda.jpg"
-                alt="A generated agenda listing each topic with a start time, duration, and action items, above Generate PDF and Email Attendees buttons"
-                width="1500"
-                height="786"
-                loading="lazy"
-                decoding="async"
-              />
+              <a class="shot-link" href="../assets/images/projects/agenda-agent/agenda.jpg" target="_blank" rel="noopener">
+                <img
+                  src="../assets/images/projects/agenda-agent/agenda.jpg"
+                  alt="A generated agenda listing each topic with a start time, duration, and action items, above Generate PDF and Email Attendees buttons"
+                  width="1500"
+                  height="786"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="visually-hidden">Open full size in a new tab</span>
+              </a>
               <figcaption>
                 The finished agenda, each topic given a start time and a length.
                 From here it exports to PDF or goes out to the attendees by

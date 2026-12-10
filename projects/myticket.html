@@ -43,9 +43,9 @@
       href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../css/base.css?v=2" />
-    <link rel="stylesheet" href="../css/layout.css?v=2" />
-    <link rel="stylesheet" href="../css/components.css?v=2" />
+    <link rel="stylesheet" href="../css/base.css?v=3" />
+    <link rel="stylesheet" href="../css/layout.css?v=3" />
+    <link rel="stylesheet" href="../css/components.css?v=3" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -86,27 +86,34 @@
             This is version 0.1, which I made as a Claude artifact, shown with
             demo data. I'm now deploying MyTicket as a web and mobile app.
           </p>
+          <p class="shot-hint">Select any screenshot to see it full size.</p>
           <div class="shot-grid">
             <figure class="shot">
-              <img
-                src="../assets/images/projects/myticket/credentials.jpg"
-                alt="The MyTicket credentials page listing six credentials by expiration date, with a caution box for three that have expired or expire soon"
-                width="1500"
-                height="1187"
-                loading="lazy"
-                decoding="async"
-              />
+              <a class="shot-link" href="../assets/images/projects/myticket/credentials.jpg" target="_blank" rel="noopener">
+                <img
+                  src="../assets/images/projects/myticket/credentials.jpg"
+                  alt="The MyTicket credentials page listing six credentials by expiration date, with a caution box for three that have expired or expire soon"
+                  width="1500"
+                  height="1187"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="visually-hidden">Open full size in a new tab</span>
+              </a>
               <figcaption>Credentials, soonest expiration first. Anything expired or close to it is flagged at the top.</figcaption>
             </figure>
             <figure class="shot">
-              <img
-                src="../assets/images/projects/myticket/sea-time.jpg"
-                alt="The MyTicket sea time page with days totaled by vessel beside a log of trips"
-                width="1500"
-                height="1188"
-                loading="lazy"
-                decoding="async"
-              />
+              <a class="shot-link" href="../assets/images/projects/myticket/sea-time.jpg" target="_blank" rel="noopener">
+                <img
+                  src="../assets/images/projects/myticket/sea-time.jpg"
+                  alt="The MyTicket sea time page with days totaled by vessel beside a log of trips"
+                  width="1500"
+                  height="1188"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="visually-hidden">Open full size in a new tab</span>
+              </a>
               <figcaption>Sea time. Trips add up by vessel, ready for sign-off.</figcaption>
             </figure>
           </div>

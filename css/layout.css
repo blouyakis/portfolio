@@ -830,6 +830,61 @@
   font-size: 0.8rem;
 }
 
+.shot-link {
+  display: block;
+  border-radius: 16px;
+  cursor: zoom-in;
+}
+
+.shot-link:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.project-detail .shot-hint {
+  margin-top: 10px;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
+
+/* Grant page: classes grouped by what they qualify you for. min() lets a
+   panel shrink below its column width on the narrowest phones. */
+.class-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 20px;
+  margin-top: 22px;
+  align-items: start;
+}
+
+.class-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.class-list li {
+  margin: 0;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.class-list li:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.class-list li:last-child {
+  padding-bottom: 0;
+}
+
+.class-list strong {
+  color: var(--text);
+}
+
 .tech-list li {
   margin: 0;
   padding: 8px 16px;
