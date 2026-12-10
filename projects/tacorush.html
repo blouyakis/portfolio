@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Bobbi Louyakis" />
+    <meta
+      name="description"
+      content="TacoRush — A concurrent web server written in C with a thread pool and priority scheduling."
+    />
+    <link
+      rel="canonical"
+      href="https://blouyakis.github.io/portfolio/projects/tacorush.html"
+    />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Bobbi Louyakis" />
+    <meta
+      property="og:url"
+      content="https://blouyakis.github.io/portfolio/projects/tacorush.html"
+    />
+    <meta property="og:title" content="TacoRush | Bobbi Louyakis" />
+    <meta
+      property="og:description"
+      content="A concurrent web server written in C with a thread pool and priority scheduling."
+    />
+    <meta
+      property="og:image"
+      content="https://blouyakis.github.io/portfolio/assets/images/og-preview.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Bobbi Louyakis — full-stack developer, mariner, and EMT"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <title>TacoRush | Bobbi Louyakis</title>
+    <link rel="icon" href="../assets/icons/logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/icons/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css?v=3" />
+    <link rel="stylesheet" href="../css/layout.css?v=3" />
+    <link rel="stylesheet" href="../css/components.css?v=3" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="page-shell">
+      <header class="page-header">
+        <a href="../index.html" class="back-link">← Back to portfolio</a>
+        <h1>TacoRush</h1>
+        <p class="section-label">
+          Systems programming <span class="course-state">Team project</span>
+        </p>
+      </header>
+      <main class="project-detail" id="main">
+        <section>
+          <h2>What it is</h2>
+          <p>
+            TacoRush is a web server written in C. Its story is a taco stand at lunch: small menu requests arrive alongside large photo requests. A pool of worker threads serves them, and a setting picks which waiting request goes next. It’s nearly complete.
+          </p>
+        </section>
+        <section>
+          <h2>My role</h2>
+          <p>
+            Built with a four-person team for CS5600 Computer Systems at Northeastern, Fall 2026. I lead the threading and scheduling code:
+          </p>
+          <ul>
+            <li>The worker thread pool, and clean startup and shutdown</li>
+            <li>The request buffer threads share, using a mutex and condition variables</li>
+            <li>The scheduler that picks the next request</li>
+            <li>Scheduler tests, request timing logs, and a memory leak check</li>
+          </ul>
+          <p>
+            My teammates built the request handling, load generator, and benchmarks. I used Claude Code to help write and test the final scheduler.
+          </p>
+        </section>
+        <section>
+          <h2>A problem worth solving</h2>
+          <p>
+            Serving small files first keeps most people from waiting behind a big photo, but a busy lunch could leave that photo waiting forever. I added aging, so a request gains priority the longer it waits. Because every request ages at the same rate, its place can be worked out once when it arrives, and a min-heap keeps the line in order.
+          </p>
+        </section>
+        <section>
+          <h2>Built with</h2>
+          <ul class="tech-list">
+            <li>C</li>
+            <li>POSIX threads</li>
+            <li>Linux</li>
+            <li>Make</li>
+            <li>Valgrind</li>
+            <li>Claude Code</li>
+          </ul>
+        </section>
+        <section>
+          <h2>The code</h2>
+          <p>
+            The repository is private while the course is in progress.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© 2026 Bobbi Louyakis</p>
+      </footer>
+    </div>
+  </body>
+</html>

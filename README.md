@@ -15,6 +15,7 @@ HTML5, CSS3, and vanilla ES6 JavaScript.
 | `projects/myticket.html` | Mariner credential and sea-time tracker (Expo, React Native, Supabase) |
 | `projects/lifeboard.html` | Shared planning and expense app (Next.js, TypeScript, Postgres) |
 | `projects/ontrack.html` | Team contribution log (Next.js, TypeScript, Supabase) |
+| `projects/tacorush.html` | Concurrent web server (C, POSIX threads) |
 | `projects/gardenbook.html` | Full-stack garden planning app (Node, Express, MongoDB, React 19) |
 | `projects/cashin.html` | Android personal finance app (Kotlin, Jetpack Compose, Firebase) |
 | `projects/agenda-agent.html` | Meeting agenda generator (Node, Express, MongoDB Atlas) |
